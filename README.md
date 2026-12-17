@@ -1,5 +1,8 @@
 # ProtoAGI Virtual Environment — v4.1
 
+<img width="1277" height="822" alt="image" src="https://github.com/user-attachments/assets/1068ce1d-895d-491c-a89b-31836f50ff4a" />
+
+
 **Authority sequence (v4.1, normative):** `CONTACT → STABILITY → STATE → PERMISSION → POLICY → ACTION → PHYSICS → AUDIT → LEARNING`
 
 **Laws (unchanged):**
