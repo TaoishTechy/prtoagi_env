@@ -1,0 +1,77 @@
+{
+  "id": "boulder_scatter",
+  "name": "Boulder Scatter",
+  "description": "Random solid boulders.",
+  "terrain_amp": 0.1,
+  "obstacles": [
+    {
+      "type": "boulder",
+      "pos": [
+        -3,
+        0,
+        1
+      ],
+      "size": [
+        0.7,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "type": "boulder",
+      "pos": [
+        1,
+        0,
+        -2
+      ],
+      "size": [
+        0.7,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "type": "boulder",
+      "pos": [
+        3,
+        0,
+        2
+      ],
+      "size": [
+        0.7,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "type": "boulder",
+      "pos": [
+        -1,
+        0,
+        3
+      ],
+      "size": [
+        0.7,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "type": "boulder",
+      "pos": [
+        2,
+        0,
+        -3
+      ],
+      "size": [
+        0.7,
+        0.6,
+        0.7
+      ]
+    }
+  ],
+  "zones": [],
+  "goals": [
+    "obstacle_clear"
+  ]
+}

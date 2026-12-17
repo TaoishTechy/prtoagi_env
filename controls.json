@@ -1,0 +1,19 @@
+[
+ "[LMB drag] orbit  [Wheel] zoom  [RMB] pick / drop (hold is stable, no spin)",
+ "[Space] throw (hold = charge)  [E] spring  [B] Bell pair  [M] measure (100 shots)",
+ "[1-6] spawn  [7] random  [F] push human  [J] jump",
+ "[C] crouch  [V] wave  [A/D] strafe side-step  [W/S] walk",
+ "[U] AUTOPILOT - learns, no stand-up, must learn to get up",
+ "[T] teleport human  [N] day/night  [Shift+M] follow cam",
+ "[F3] debug  [F9] export CSV  [F12] screenshot",
+ "[Ctrl+S] save  [L] load  [G] gravity  [Q] quantum",
+ "[H] HUD  [P] pause  [R] reset  [ESC] quit",
+ "[F2] toggle camera focus E1/E2",
+ "[F5] previous map  [F6] next map  [F7] reset to flat_arena",
+ "[= / -] terrain amplitude  [ [ / ] ] difficulty",
+ "[F8] toggle supine spawn on focused entity",
+ "[F10] cycle maze  [Left/Right] yaw pivot",
+ "[I] toggle inspector on focused entity",
+ "[2] select E2  [Shift+S] dyad signal  [Shift+D] dyad benchmark  [Shift+F] dyad fairness",
+ "[Shift+T] dyad safety  [B] buried-human HUD (prone+low COM)"
+]

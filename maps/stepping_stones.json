@@ -1,0 +1,78 @@
+{
+  "id": "stepping_stones",
+  "name": "Stepping Stones",
+  "description": "Raised solid platforms over low ground.",
+  "terrain_amp": 0.05,
+  "obstacles": [
+    {
+      "type": "platform",
+      "pos": [
+        -3.0,
+        0.3,
+        0
+      ],
+      "size": [
+        0.8,
+        0.3,
+        0.8
+      ]
+    },
+    {
+      "type": "platform",
+      "pos": [
+        -1.5,
+        0.3,
+        0
+      ],
+      "size": [
+        0.8,
+        0.3,
+        0.8
+      ]
+    },
+    {
+      "type": "platform",
+      "pos": [
+        0.0,
+        0.3,
+        0
+      ],
+      "size": [
+        0.8,
+        0.3,
+        0.8
+      ]
+    },
+    {
+      "type": "platform",
+      "pos": [
+        1.5,
+        0.3,
+        0
+      ],
+      "size": [
+        0.8,
+        0.3,
+        0.8
+      ]
+    },
+    {
+      "type": "platform",
+      "pos": [
+        3.0,
+        0.3,
+        0
+      ],
+      "size": [
+        0.8,
+        0.3,
+        0.8
+      ]
+    }
+  ],
+  "zones": [],
+  "goals": [
+    "balance_stable",
+    "speed_control"
+  ]
+}

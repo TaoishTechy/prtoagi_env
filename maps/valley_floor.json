@@ -1,0 +1,11 @@
+{
+  "id": "valley_floor",
+  "name": "Valley Floor",
+  "description": "Depression with soft edges.",
+  "terrain_amp": 0.18,
+  "obstacles": [],
+  "zones": [],
+  "goals": [
+    "terrain_adapt"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "deep_pool",
+  "name": "Deep Pool",
+  "description": "Deep water zone requiring buoyancy management.",
+  "terrain_amp": 0.05,
+  "obstacles": [],
+  "zones": [
+    {
+      "type": "water",
+      "x": [
+        -4,
+        4
+      ],
+      "z": [
+        -4,
+        4
+      ],
+      "depth": 0.9
+    }
+  ],
+  "goals": [
+    "energy_conserve"
+  ]
+}

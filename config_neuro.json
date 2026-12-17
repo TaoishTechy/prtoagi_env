@@ -1,0 +1,29 @@
+{
+ "VERSION": "4.1",
+ "NEURO_ENABLED": true,
+ "EVIDENCE_CLASS": "SPECULATIVE",
+ "ACTUATOR": "none",
+ "DOMAINS": [
+  "dopamine",
+  "serotonin",
+  "norepinephrine",
+  "acetylcholine",
+  "gaba",
+  "glutamate",
+  "endorphins",
+  "oxytocin",
+  "histamine",
+  "adenosine",
+  "endocannabinoids",
+  "bdnf"
+ ],
+ "N_OUTPUTS": 144,
+ "CAPS": {
+  "epsilon_mod": 0.1,
+  "entropy_target_mod": 0.2,
+  "wait_bias": 0.2,
+  "speech_gate_mod": 0.2,
+  "explore_mod": 0.15
+ },
+ "FENCE": "NOT medical advice, NOT diagnosis, NOT treatment, NOT a measurement of real brain chemistry. Labels for policy variables only."
+}

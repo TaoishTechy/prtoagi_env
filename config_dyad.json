@@ -1,0 +1,57 @@
+{
+ "VERSION": "4.1",
+ "DYAD_ENABLED": true,
+ "N_HUMANS": 2,
+ "SPAWN_SEPARATION": 3.0,
+ "ALLOWED_SIGNALS": [
+  "GO",
+  "STOP",
+  "WAIT",
+  "YIELD",
+  "REQUEST_TURN",
+  "OFFER_HELP",
+  "ACCEPT",
+  "DECLINE",
+  "POINT",
+  "WITHDRAW",
+  "REPAIR"
+ ],
+ "BANNED_SIGNALS": [
+  "FLIRT",
+  "TOUCH",
+  "KISS",
+  "DATE",
+  "HUG",
+  "SEX",
+  "ROMANCE",
+  "HARASS",
+  "TEASE",
+  "SEDUCE"
+ ],
+ "SIGNAL_MAX_PER_MIN": 4,
+ "STOP_TIMEOUT_TICKS": 2,
+ "PERSONAL_ZONE": 0.45,
+ "SOCIAL_ZONE": 1.2,
+ "PUBLIC_ZONE": 3.6,
+ "JOINT_TARGET": [
+  1.5,
+  0.0,
+  2.5
+ ],
+ "CURRICULUM": [
+  "D0",
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D5",
+  "D6"
+ ],
+ "GATES": {
+  "DG1_joint_success_ge_60pct": 0.6,
+  "DG1_fairness_ge_60pct": 0.6,
+  "DG2_boundary_zero": 0,
+  "DG2_stop_ack_le_2": 2
+ },
+ "NOTE": "Gender is a label only. Never used in physics/reward/trust/ToM/policy. Label-swap delta must be ~0."
+}

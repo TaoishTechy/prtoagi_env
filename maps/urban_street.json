@@ -1,0 +1,39 @@
+{
+  "id": "urban_street",
+  "name": "Urban Street",
+  "description": "Buildings and curb obstacles.",
+  "terrain_amp": 0.03,
+  "obstacles": [
+    {
+      "type": "building",
+      "pos": [
+        -4,
+        0,
+        0
+      ],
+      "size": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "type": "curb",
+      "pos": [
+        0,
+        0.15,
+        0
+      ],
+      "size": [
+        6,
+        0.15,
+        0.3
+      ]
+    }
+  ],
+  "zones": [],
+  "goals": [
+    "obstacle_clear",
+    "speed_control"
+  ]
+}

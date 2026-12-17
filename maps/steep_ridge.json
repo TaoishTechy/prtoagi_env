@@ -1,0 +1,26 @@
+{
+  "id": "steep_ridge",
+  "name": "Steep Ridge",
+  "description": "Pronounced ridge requiring careful gait.",
+  "terrain_amp": 0.35,
+  "obstacles": [
+    {
+      "type": "wall",
+      "pos": [
+        0,
+        0,
+        4
+      ],
+      "size": [
+        2,
+        1.5,
+        0.3
+      ]
+    }
+  ],
+  "zones": [],
+  "goals": [
+    "terrain_adapt",
+    "recovery"
+  ]
+}

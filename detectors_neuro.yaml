@@ -1,0 +1,14 @@
+# detectors_neuro.yaml v3.0 — neuro detectors (audit only, SPECULATIVE)
+depletion_DA_high:
+  threshold: 0.8
+  action: log + reduce explore_mod
+adenosine_high:
+  threshold: 0.8
+  action: log + speech_gate down
+cortisol_high:
+  threshold: 0.8
+  action: log + 5HT output suppressed (directional test)
+rpe_sign_flip:
+  action: log RPE sign change
+policy_cap_hit:
+  action: log when any policy knob hits cap

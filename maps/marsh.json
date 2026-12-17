@@ -1,0 +1,24 @@
+{
+  "id": "marsh",
+  "name": "Marsh",
+  "description": "Muddy soft ground with intermittent water.",
+  "terrain_amp": 0.06,
+  "obstacles": [],
+  "zones": [
+    {
+      "type": "water",
+      "x": [
+        -6,
+        6
+      ],
+      "z": [
+        -6,
+        6
+      ],
+      "depth": 0.2
+    }
+  ],
+  "goals": [
+    "energy_conserve"
+  ]
+}

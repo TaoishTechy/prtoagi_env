@@ -1,0 +1,38 @@
+{
+  "id": "canyon",
+  "name": "Canyon",
+  "description": "Deep cuts with raised banks.",
+  "terrain_amp": 0.3,
+  "obstacles": [
+    {
+      "type": "bank",
+      "pos": [
+        -5,
+        0.5,
+        0
+      ],
+      "size": [
+        1,
+        1,
+        10
+      ]
+    },
+    {
+      "type": "bank",
+      "pos": [
+        5,
+        0.5,
+        0
+      ],
+      "size": [
+        1,
+        1,
+        10
+      ]
+    }
+  ],
+  "zones": [],
+  "goals": [
+    "terrain_adapt"
+  ]
+}

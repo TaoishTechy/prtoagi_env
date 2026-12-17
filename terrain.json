@@ -1,0 +1,14 @@
+{
+  "version": "4.0",
+  "grid": 64,
+  "cell": 0.5,
+  "base_height": 0.0,
+  "pockets": [
+    {"type": "water", "center": [-6.0, 3.0], "radius": 2.5, "depth": 0.45, "water_y": 0.2},
+    {"type": "water", "center": [5.0, -4.0], "radius": 1.8, "depth": 0.3, "water_y": 0.1},
+    {"type": "fire", "center": [0.0, 6.0], "radius": 1.5, "heat": 0.7, "flame_h": 1.2},
+    {"type": "mud", "center": [-4.0, -5.0], "radius": 2.0, "drag": 2.0},
+    {"type": "ice", "center": [6.0, 2.0], "radius": 1.5, "friction": 0.15},
+    {"type": "sand", "center": [-7.0, -1.0], "radius": 2.2, "drag": 1.4}
+  ]
+}

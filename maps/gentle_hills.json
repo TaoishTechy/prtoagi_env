@@ -1,0 +1,12 @@
+{
+  "id": "gentle_hills",
+  "name": "Gentle Hills",
+  "description": "Low-amplitude rolling hills.",
+  "terrain_amp": 0.12,
+  "obstacles": [],
+  "zones": [],
+  "goals": [
+    "terrain_adapt",
+    "balance_stable"
+  ]
+}

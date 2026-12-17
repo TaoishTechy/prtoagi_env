@@ -1,0 +1,25 @@
+{
+  "id": "narrow_bridge",
+  "name": "Narrow Bridge",
+  "description": "Long thin elevated walkway.",
+  "terrain_amp": 0.02,
+  "obstacles": [
+    {
+      "type": "bridge",
+      "pos": [
+        0,
+        0.4,
+        0
+      ],
+      "size": [
+        0.6,
+        0.2,
+        8
+      ]
+    }
+  ],
+  "zones": [],
+  "goals": [
+    "balance_stable"
+  ]
+}

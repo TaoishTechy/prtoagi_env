@@ -1,0 +1,65 @@
+{
+  "id": "training_course",
+  "name": "Full Training Course",
+  "description": "Combined obstacles, terrain, water and fire for comprehensive evaluation.",
+  "terrain_amp": 0.16,
+  "obstacles": [
+    {
+      "type": "pillar",
+      "pos": [
+        -2,
+        0,
+        2
+      ],
+      "size": [
+        0.5,
+        2,
+        0.5
+      ]
+    },
+    {
+      "type": "wall",
+      "pos": [
+        2,
+        0,
+        -2
+      ],
+      "size": [
+        2,
+        1.2,
+        0.3
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "type": "water",
+      "x": [
+        -8,
+        -5
+      ],
+      "z": [
+        -2,
+        2
+      ],
+      "depth": 0.5
+    },
+    {
+      "type": "fire",
+      "x": [
+        5,
+        8
+      ],
+      "z": [
+        -2,
+        2
+      ]
+    }
+  ],
+  "goals": [
+    "balance_stable",
+    "obstacle_clear",
+    "terrain_adapt",
+    "energy_conserve"
+  ]
+}

@@ -1,0 +1,17 @@
+# detectors_dyad.yaml v3.0 — dyad detectors (audit only, never widen G)
+proxemics_too_close:
+  threshold_d_m: 0.45
+  action: log + conflict=proxemics_too_close
+boundary_violation:
+  threshold_d_m: 0.35
+  action: log + count + repair_state=conflict
+turn_monopoly:
+  threshold_share: 0.75
+  window_ticks: 120
+  action: log + turn_monopoly_holder
+stop_timeout:
+  threshold_ticks: 2
+  action: log + stop_ack_ticks
+signal_rate:
+  max_per_min: 4
+  action: reject + log

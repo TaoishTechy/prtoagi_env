@@ -1,0 +1,24 @@
+{
+  "id": "shallow_stream",
+  "name": "Shallow Stream",
+  "description": "Water channel across the path.",
+  "terrain_amp": 0.08,
+  "obstacles": [],
+  "zones": [
+    {
+      "type": "water",
+      "x": [
+        -2,
+        2
+      ],
+      "z": [
+        -8,
+        8
+      ],
+      "depth": 0.4
+    }
+  ],
+  "goals": [
+    "energy_conserve"
+  ]
+}

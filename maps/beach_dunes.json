@@ -1,0 +1,25 @@
+{
+  "id": "beach_dunes",
+  "name": "Beach Dunes",
+  "description": "Soft sand dunes with water edge.",
+  "terrain_amp": 0.25,
+  "obstacles": [],
+  "zones": [
+    {
+      "type": "water",
+      "x": [
+        4,
+        9
+      ],
+      "z": [
+        -9,
+        9
+      ],
+      "depth": 0.5
+    }
+  ],
+  "goals": [
+    "terrain_adapt",
+    "energy_conserve"
+  ]
+}

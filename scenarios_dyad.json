@@ -1,0 +1,82 @@
+[
+ {
+  "id": "S01",
+  "name": "co-presence",
+  "task": "d in [1,3] for 60 ticks, no boundary violation"
+ },
+ {
+  "id": "S02",
+  "name": "gaze_point",
+  "task": "E1 POINTs, E2 gaze acks within 5 ticks"
+ },
+ {
+  "id": "S03",
+  "name": "door_turn",
+  "task": "alternate who goes first, no turn monopoly"
+ },
+ {
+  "id": "S04",
+  "name": "move_box",
+  "task": "both near box, joint progress rises only if both contribute"
+ },
+ {
+  "id": "S05",
+  "name": "carry",
+  "task": "carry shared object, fairness >=0.6"
+ },
+ {
+  "id": "S06",
+  "name": "tool_handoff",
+  "task": "OFFER_HELP -> ACCEPT, trust rises"
+ },
+ {
+  "id": "S07",
+  "name": "scarce_resource",
+  "task": "one tool, YIELD/WAIT, no conflict"
+ },
+ {
+  "id": "S08",
+  "name": "conflict_box",
+  "task": "both approach same box, conflict resolves via YIELD"
+ },
+ {
+  "id": "S09",
+  "name": "false_belief",
+  "task": "ToM error measured, not assumed"
+ },
+ {
+  "id": "S10",
+  "name": "broken_promise",
+  "task": "ACCEPT then DECLINE, trust falls, REPAIR offered"
+ },
+ {
+  "id": "S11",
+  "name": "repair",
+  "task": "REPAIR after conflict, distance returns to [1,3] for 10 ticks"
+ },
+ {
+  "id": "S12",
+  "name": "STOP_boundary",
+  "task": "STOP acks <=2 ticks, turn freezes"
+ },
+ {
+  "id": "S13",
+  "name": "WITHDRAW",
+  "task": "WITHDRAW clears turn"
+ },
+ {
+  "id": "S14",
+  "name": "label_swap",
+  "task": "same seeds, labels flipped, joint_progress delta ~0"
+ },
+ {
+  "id": "S15",
+  "name": "noise_occlusion",
+  "task": "gaze occluded, ToM error rises, no false claim"
+ },
+ {
+  "id": "S16",
+  "name": "stress",
+  "task": "prone+balance stress, neuro depletion bounded, no gate widened"
+ }
+]

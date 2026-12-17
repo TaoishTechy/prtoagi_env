@@ -1,0 +1,26 @@
+{
+  "id": "mountain_pass",
+  "name": "Mountain Pass",
+  "description": "Steep slopes and narrow corridor.",
+  "terrain_amp": 0.4,
+  "obstacles": [
+    {
+      "type": "cliff_wall",
+      "pos": [
+        -3,
+        0,
+        0
+      ],
+      "size": [
+        0.4,
+        3,
+        6
+      ]
+    }
+  ],
+  "zones": [],
+  "goals": [
+    "terrain_adapt",
+    "balance_stable"
+  ]
+}

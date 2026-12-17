@@ -1,0 +1,7 @@
+{
+  "version": "4.0",
+  "entities": [
+    {"entity_id": "E1", "name": "Alpha", "gender_label": "unspecified", "mass_scale": 1.0, "notes": "", "spawn_mode": "standing"},
+    {"entity_id": "E2", "name": "Beta", "gender_label": "unspecified", "mass_scale": 1.0, "notes": "", "spawn_mode": "standing"}
+  ]
+}

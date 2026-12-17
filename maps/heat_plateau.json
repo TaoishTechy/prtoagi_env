@@ -1,0 +1,23 @@
+{
+  "id": "heat_plateau",
+  "name": "Heat Plateau",
+  "description": "Elevated heat area.",
+  "terrain_amp": 0.2,
+  "obstacles": [],
+  "zones": [
+    {
+      "type": "fire",
+      "x": [
+        -3,
+        3
+      ],
+      "z": [
+        -3,
+        3
+      ]
+    }
+  ],
+  "goals": [
+    "terrain_adapt"
+  ]
+}

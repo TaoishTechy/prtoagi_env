@@ -1,0 +1,23 @@
+{
+ "VERSION": "4.1",
+ "META_ENABLED": true,
+ "EVIDENCE_CLASS": "CANDIDATE",
+ "ACTUATOR": "none",
+ "KAPPA_WINDOW": 128,
+ "HORIZON_MAX": 3,
+ "STAGES": [
+  "2.9",
+  "3.0",
+  "3.5",
+  "4.0"
+ ],
+ "DETECTORS": [
+  "kappa_drop",
+  "entropy_spike",
+  "intent_gap",
+  "self_err_high",
+  "recall_collapse",
+  "dyad_fairness_drop"
+ ],
+ "PROMOTION_RULE": "No stage claimed by narrative. Gates in gates.py must be computed from logs + bench rows."
+}

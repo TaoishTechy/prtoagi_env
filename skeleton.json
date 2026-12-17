@@ -1,0 +1,289 @@
+{
+ "joints": [
+  {
+   "name": "pelvis",
+   "parent": null,
+   "offset": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "min": -3.14,
+   "max": 3.14
+  },
+  {
+   "name": "spine",
+   "parent": "pelvis",
+   "offset": [
+    0.0,
+    0.35,
+    0.0
+   ],
+   "min": -0.4,
+   "max": 0.6
+  },
+  {
+   "name": "chest",
+   "parent": "spine",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "min": -0.3,
+   "max": 0.4
+  },
+  {
+   "name": "neck",
+   "parent": "chest",
+   "offset": [
+    0.0,
+    0.22,
+    0.0
+   ],
+   "min": -0.6,
+   "max": 0.6
+  },
+  {
+   "name": "head",
+   "parent": "neck",
+   "offset": [
+    0.0,
+    0.18,
+    0.0
+   ],
+   "min": -0.5,
+   "max": 0.5
+  },
+  {
+   "name": "shoulder_l",
+   "parent": "chest",
+   "offset": [
+    -0.22,
+    0.1,
+    0.0
+   ],
+   "min": -2.5,
+   "max": 2.5
+  },
+  {
+   "name": "elbow_l",
+   "parent": "shoulder_l",
+   "offset": [
+    -0.32,
+    0.0,
+    0.0
+   ],
+   "min": -2.5,
+   "max": 0.0
+  },
+  {
+   "name": "wrist_l",
+   "parent": "elbow_l",
+   "offset": [
+    -0.28,
+    0.0,
+    0.0
+   ],
+   "min": -1.5,
+   "max": 1.5
+  },
+  {
+   "name": "shoulder_r",
+   "parent": "chest",
+   "offset": [
+    0.22,
+    0.1,
+    0.0
+   ],
+   "min": -2.5,
+   "max": 2.5
+  },
+  {
+   "name": "elbow_r",
+   "parent": "shoulder_r",
+   "offset": [
+    0.32,
+    0.0,
+    0.0
+   ],
+   "min": 0.0,
+   "max": 2.5
+  },
+  {
+   "name": "wrist_r",
+   "parent": "elbow_r",
+   "offset": [
+    0.28,
+    0.0,
+    0.0
+   ],
+   "min": -1.5,
+   "max": 1.5
+  },
+  {
+   "name": "hip_l",
+   "parent": "pelvis",
+   "offset": [
+    -0.12,
+    -0.05,
+    0.0
+   ],
+   "min": -1.5,
+   "max": 1.5
+  },
+  {
+   "name": "knee_l",
+   "parent": "hip_l",
+   "offset": [
+    0.0,
+    -0.45,
+    0.0
+   ],
+   "min": 0.0,
+   "max": 2.5
+  },
+  {
+   "name": "ankle_l",
+   "parent": "knee_l",
+   "offset": [
+    0.0,
+    -0.45,
+    0.0
+   ],
+   "min": -0.8,
+   "max": 0.8
+  },
+  {
+   "name": "hip_r",
+   "parent": "pelvis",
+   "offset": [
+    0.12,
+    -0.05,
+    0.0
+   ],
+   "min": -1.5,
+   "max": 1.5
+  },
+  {
+   "name": "knee_r",
+   "parent": "hip_r",
+   "offset": [
+    0.0,
+    -0.45,
+    0.0
+   ],
+   "min": 0.0,
+   "max": 2.5
+  },
+  {
+   "name": "ankle_r",
+   "parent": "knee_r",
+   "offset": [
+    0.0,
+    -0.45,
+    0.0
+   ],
+   "min": -0.8,
+   "max": 0.8
+  }
+ ],
+ "limbs": [
+  [
+   "torso_upper",
+   "pelvis",
+   "spine",
+   0.35,
+   0.14,
+   "torso"
+  ],
+  [
+   "torso_mid",
+   "spine",
+   "chest",
+   0.3,
+   0.15,
+   "torso"
+  ],
+  [
+   "neck",
+   "chest",
+   "neck",
+   0.22,
+   0.06,
+   "head"
+  ],
+  [
+   "head",
+   "neck",
+   "head",
+   0.18,
+   0.11,
+   "head"
+  ],
+  [
+   "upper_arm_l",
+   "shoulder_l",
+   "elbow_l",
+   0.32,
+   0.055,
+   "upper_arm"
+  ],
+  [
+   "lower_arm_l",
+   "elbow_l",
+   "wrist_l",
+   0.28,
+   0.045,
+   "lower_arm"
+  ],
+  [
+   "upper_arm_r",
+   "shoulder_r",
+   "elbow_r",
+   0.32,
+   0.055,
+   "upper_arm"
+  ],
+  [
+   "lower_arm_r",
+   "elbow_r",
+   "wrist_r",
+   0.28,
+   0.045,
+   "lower_arm"
+  ],
+  [
+   "upper_leg_l",
+   "hip_l",
+   "knee_l",
+   0.45,
+   0.075,
+   "upper_leg"
+  ],
+  [
+   "lower_leg_l",
+   "knee_l",
+   "ankle_l",
+   0.45,
+   0.06,
+   "lower_leg"
+  ],
+  [
+   "upper_leg_r",
+   "hip_r",
+   "knee_r",
+   0.45,
+   0.075,
+   "upper_leg"
+  ],
+  [
+   "lower_leg_r",
+   "knee_r",
+   "ankle_r",
+   0.45,
+   0.06,
+   "lower_leg"
+  ]
+ ]
+}

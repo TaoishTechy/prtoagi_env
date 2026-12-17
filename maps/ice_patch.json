@@ -1,0 +1,23 @@
+{
+  "id": "ice_patch",
+  "name": "Ice Patch",
+  "description": "Low-friction zone (simulated via zone).",
+  "terrain_amp": 0.05,
+  "obstacles": [],
+  "zones": [
+    {
+      "type": "ice",
+      "x": [
+        -3,
+        3
+      ],
+      "z": [
+        -3,
+        3
+      ]
+    }
+  ],
+  "goals": [
+    "balance_stable"
+  ]
+}

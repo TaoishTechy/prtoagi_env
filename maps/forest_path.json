@@ -1,0 +1,65 @@
+{
+  "id": "forest_path",
+  "name": "Forest Path",
+  "description": "Trees (pillars) and soft undergrowth.",
+  "terrain_amp": 0.14,
+  "obstacles": [
+    {
+      "type": "tree",
+      "pos": [
+        -4,
+        0,
+        0
+      ],
+      "size": [
+        0.5,
+        2.5,
+        0.5
+      ]
+    },
+    {
+      "type": "tree",
+      "pos": [
+        0,
+        0,
+        2
+      ],
+      "size": [
+        0.5,
+        2.5,
+        0.5
+      ]
+    },
+    {
+      "type": "tree",
+      "pos": [
+        3,
+        0,
+        -1
+      ],
+      "size": [
+        0.5,
+        2.5,
+        0.5
+      ]
+    },
+    {
+      "type": "tree",
+      "pos": [
+        -2,
+        0,
+        -3
+      ],
+      "size": [
+        0.5,
+        2.5,
+        0.5
+      ]
+    }
+  ],
+  "zones": [],
+  "goals": [
+    "obstacle_clear",
+    "terrain_adapt"
+  ]
+}

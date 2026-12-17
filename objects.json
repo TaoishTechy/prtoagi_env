@@ -1,0 +1,12 @@
+{
+  "version": "4.0",
+  "objects": [
+    {"id": "fence_01", "type": "fence", "pos": [2.0, 0.0, 0.0], "size": [3.0, 1.2, 0.15], "color": [120, 90, 60], "static": true},
+    {"id": "door_01", "type": "door", "pos": [0.0, 0.0, 4.0], "size": [1.0, 2.0, 0.08], "hinge": "left", "angle": 0.0, "state": "closed", "color": [90, 60, 40], "static": true},
+    {"id": "rock_climb_01", "type": "rock", "pos": [-3.0, 0.0, 2.0], "size": [1.2, 0.6, 1.0], "climbable": true, "top_y": 0.6, "color": [100, 100, 110], "static": true},
+    {"id": "tree_01", "type": "tree", "pos": [4.0, 0.0, -2.0], "trunk": [0.4, 2.5], "canopy": [1.5, 0.8], "color": [60, 100, 40], "static": true},
+    {"id": "bush_01", "type": "bush", "pos": [-2.0, 0.0, -3.0], "radius": 0.8, "height": 0.6, "drag": 1.5, "color": [40, 90, 30], "static": true},
+    {"id": "crouch_bar_01", "type": "crouch_bar", "pos": [1.0, 0.85, -1.0], "size": [2.0, 0.08, 0.08], "clearance_h": 0.85, "color": [180, 180, 180], "static": true},
+    {"id": "chair_01", "type": "chair", "pos": [-4.0, 0.0, 1.0], "size": [0.5, 0.45, 0.5], "seat_h": 0.45, "color": [110, 70, 40], "static": true}
+  ]
+}

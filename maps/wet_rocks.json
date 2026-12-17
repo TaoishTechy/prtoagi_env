@@ -1,0 +1,39 @@
+{
+  "id": "wet_rocks",
+  "name": "Wet Rocks",
+  "description": "Slippery rocks near water.",
+  "terrain_amp": 0.15,
+  "obstacles": [
+    {
+      "type": "rock",
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "size": [
+        0.6,
+        0.4,
+        0.6
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "type": "water",
+      "x": [
+        -3,
+        0
+      ],
+      "z": [
+        -3,
+        3
+      ],
+      "depth": 0.3
+    }
+  ],
+  "goals": [
+    "obstacle_clear",
+    "terrain_adapt"
+  ]
+}

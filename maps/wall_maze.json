@@ -1,0 +1,38 @@
+{
+  "id": "wall_maze",
+  "name": "Wall Maze",
+  "description": "Simple maze of solid walls.",
+  "terrain_amp": 0.03,
+  "obstacles": [
+    {
+      "type": "wall",
+      "pos": [
+        0,
+        0,
+        2
+      ],
+      "size": [
+        4,
+        1.2,
+        0.3
+      ]
+    },
+    {
+      "type": "wall",
+      "pos": [
+        2,
+        0,
+        -1
+      ],
+      "size": [
+        0.3,
+        1.2,
+        3
+      ]
+    }
+  ],
+  "zones": [],
+  "goals": [
+    "obstacle_clear"
+  ]
+}

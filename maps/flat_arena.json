@@ -1,0 +1,12 @@
+{
+  "id": "flat_arena",
+  "name": "Flat Arena",
+  "description": "Open flat ground for baseline mobility.",
+  "terrain_amp": 0.02,
+  "obstacles": [],
+  "zones": [],
+  "goals": [
+    "balance_stable",
+    "energy_conserve"
+  ]
+}

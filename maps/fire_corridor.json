@@ -1,0 +1,34 @@
+{
+  "id": "fire_corridor",
+  "name": "Fire Corridor",
+  "description": "Narrow path between heat zones.",
+  "terrain_amp": 0.05,
+  "obstacles": [],
+  "zones": [
+    {
+      "type": "fire",
+      "x": [
+        -8,
+        -2
+      ],
+      "z": [
+        -8,
+        8
+      ]
+    },
+    {
+      "type": "fire",
+      "x": [
+        2,
+        8
+      ],
+      "z": [
+        -8,
+        8
+      ]
+    }
+  ],
+  "goals": [
+    "obstacle_clear"
+  ]
+}

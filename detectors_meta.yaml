@@ -1,0 +1,20 @@
+# detectors_meta.yaml v3.0 — meta detectors (audit only)
+kappa_drop:
+  threshold_kappa: 0.30
+  action: log + horizon=1
+entropy_spike:
+  threshold_H: 2.5
+  action: log + mode=entropy
+intent_gap:
+  threshold_iota: 0.6
+  action: log
+self_err_high:
+  threshold: 0.5
+  action: log
+recall_collapse:
+  threshold_d: 0.01
+  min_cycles: 100
+  action: log
+kappa_lies:
+  condition: kappa>0.75 and pred_err>0.5
+  action: log drift_flag, never widen G

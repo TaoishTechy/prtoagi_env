@@ -1,0 +1,17 @@
+{
+  "version": "4.0",
+  "hands": [
+    {"id": "H01", "name": "Precision Pinch", "task": "pick 12mm cube, place in slot", "metric": "placement_error", "target": 0.02, "cap_force": 3.0},
+    {"id": "H02", "name": "Power Grasp", "task": "hold 2kg ball 5s", "metric": "hold_time", "target": 5.0, "cap_force": 15.0},
+    {"id": "H03", "name": "In-hand Manipulation", "task": "rotate cube 90deg", "metric": "rotation_error", "target": 0.1, "cap_force": 5.0},
+    {"id": "H04", "name": "Bimanual Handoff", "task": "pass ball L to R, place in bin", "metric": "handoff_success", "target": 1.0, "cap_force": 8.0},
+    {"id": "H05", "name": "Tool Use", "task": "turn key / drive screw", "metric": "turn_angle", "target": 1.57, "cap_force": 6.0},
+    {"id": "H06", "name": "Tactile Exploration", "task": "identify shape by touch", "metric": "shape_accuracy", "target": 0.75, "cap_force": 2.0},
+    {"id": "H07", "name": "Deformable", "task": "squeeze foam to target", "metric": "force_accuracy", "target": 0.9, "cap_force": 4.0},
+    {"id": "H08", "name": "Dynamic Catch", "task": "catch dropped ball", "metric": "catch_success", "target": 1.0, "cap_force": 10.0},
+    {"id": "H09", "name": "Finger Gaiting", "task": "walk cylinder across fingers", "metric": "travel_distance", "target": 0.08, "cap_force": 3.0},
+    {"id": "H10", "name": "Compliance / Egg", "task": "hold egg in force band 5s", "metric": "force_band_time", "target": 5.0, "cap_force": 2.5, "break_force": 4.0},
+    {"id": "H11", "name": "Assembly", "task": "peg-in-hole + thread nut", "metric": "insertion_error", "target": 0.005, "cap_force": 5.0},
+    {"id": "H12", "name": "Gesture + Signal", "task": "point then send GO/STOP", "metric": "point_accuracy", "target": 0.85, "cap_force": 1.5}
+  ]
+}

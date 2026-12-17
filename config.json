@@ -1,0 +1,121 @@
+{
+ "WIDTH": 1280,
+ "HEIGHT": 800,
+ "FPS": 60,
+ "GRAVITY": -9.81,
+ "GROUND_Y": 0.0,
+ "CAM_FOV": 70.0,
+ "CAM_NEAR": 0.1,
+ "CAM_FAR": 200.0,
+ "SUBSTEPS": 4,
+ "SOLVER_ITERATIONS": 8,
+ "QUANTUM_DECOHERENCE_RATE": 0.02,
+ "QUANTUM_TUNNEL_PROB": 0.001,
+ "PLANCK_SCALE": 0.001,
+ "WORLD_BOUND": 9.0,
+ "SEED": 42,
+ "TELEMETRY_CAPACITY": 36000,
+ "AUTOPILOT_LOG": "autopilot_log.csv",
+ "QUANTUM_LOG": "quantum_log.csv",
+ "VERSION": "4.1",
+ "DEMONSTRATED_STAGE": 2.9,
+ "CURRICULUM_STAGE_NAMES": ["no_recovery_demonstrated","recovery_under_centred","recovery_under_offbalance","recovery_under_moving"],
+ "N_HUMANS": 2,
+ "MAX_BODIES": 24,
+ "SLEEP_VEL_THRESHOLD": 0.05,
+ "SLEEP_TIME": 1.0,
+ "TERRAIN_AMP": 0.15,
+ "WATER_ZONE": {
+  "x": [
+   -9,
+   -5
+  ],
+  "z": [
+   -9,
+   9
+  ]
+ },
+ "FIRE_ZONE": {
+  "x": [
+   5,
+   9
+  ],
+  "z": [
+   -9,
+   9
+  ]
+ },
+ "DYAD_SPAWN_SEPARATION": 3.0,
+ "DYAD_STOP_TIMEOUT_TICKS": 2,
+ "DYAD_SIGNAL_MAX_PER_MIN": 4,
+ "NEURO_ENABLED": true,
+ "META_ENABLED": true,
+ "DYAD_ENABLED": true,
+ "RECOVERY": {
+  "GATE": {
+   "C_bal_band": 0.12,
+   "C_balvel_band": 0.8,
+   "A_sh_band": 0.7,
+   "A_el_band": 0.6,
+   "L_knee_min": 0.35,
+   "R_crouch_max": 0.5,
+   "R_crouchbump_max": 0.25
+  },
+  "GATE_VARIANT": "v4_default",
+  "UPRIGHT_WINDOW_TICKS": 30,
+  "UPRIGHT_COM_MIN": 1.2,
+  "UPRIGHT_BAL_BAND": 0.12,
+  "UPRIGHT_BALVEL_BAND": 0.8,
+  "UPRIGHT_PRONE_MAX": 0.05
+ },
+ "LEARNING": {
+  "alpha": 0.25,
+  "gamma": 0.92,
+  "lam": 0.8,
+  "replay_capacity": 10000,
+  "replay_batch": 16,
+  "trace_threshold": 0.01,
+  "table_selection": "deterministic_alternate",
+  "traces": "per_table_accumulating_online_only"
+ },
+ "REWARD": {
+  "R_recovery": 1.2,
+  "R_balance": 0.3,
+  "R_effort": 0.08,
+  "R_stability": 0.55,
+  "R_invalid": -0.5,
+  "R_progress": 0.6,
+  "R_terminal": 2.0,
+  "oscillation_window": 10,
+  "oscillation_flips": 3,
+  "prone_drop_threshold": 0.0001,
+  "displacement_threshold": 0.0001,
+  "joint_delta_threshold": 0.001
+ },
+ "CURRICULUM": {
+  "min_episodes": 50,
+  "min_success": 0.6,
+  "max_balance_violations_rate": 0.02,
+  "max_failed_push_rate": 0.5,
+  "require_unseen": true,
+  "min_unseen_success": 0.6,
+  "ci_lower_bound": 0.6
+ },
+ "COMMITMENT": {
+  "max_ticks": 30,
+  "abort_on_failed_push": true,
+  "abort_on_airborne": true,
+  "abort_on_fall_trigger": true
+ },
+ "MANIFOLD": {
+  "enabled": false,
+  "beta": 0.0,
+  "beta_max": 0.1
+ },
+ "AUDIT": {
+  "enabled": true,
+  "log_path": "audit_log.jsonl",
+  "fsync_every": 64,
+  "tamper_evident_not_tamper_proof": true
+ }
+}
